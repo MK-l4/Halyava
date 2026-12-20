@@ -1,0 +1,7 @@
+{
+  "name": "halyava-vpn-sub",
+  "version": "1.0.0",
+  "description": "VPN subscription API for HalyavaVpn on Vercel",
+  "type": "module",
+  "private": true
+}
