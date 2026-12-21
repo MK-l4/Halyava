@@ -32,7 +32,7 @@ export default async function handler(req, res) {
     return res.end('Failed to read configs.txt');
   }
 
-  const profileTitle = 'HalyavaVpn Parser 🔥';
+  const profileTitle = 'Halyava Parser 🔥';
   const announceText = [
     'HalyavaVpn ⚡️',
     '💬Канал - HalyavaVpnz',
